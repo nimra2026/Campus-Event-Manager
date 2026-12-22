@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create New Event"
+            android:textColor="#493B68"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fill in the details to organize your event"
+            android:textColor="#77738A"
+            android:textSize="14sp"
+            android:layout_marginBottom="22dp"/>
+
+        <EditText
+            android:id="@+id/etEventTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Event Title"
+            android:padding="14dp"
+            android:backgroundTint="#B9A5DD"
+            android:inputType="textCapSentences"/>
+
+        <EditText
+            android:id="@+id/etEventDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Event Description"
+            android:gravity="top"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"
+            android:inputType="textMultiLine"/>
+
+        <EditText
+            android:id="@+id/etEventCategory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Event Category"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"/>
+
+        <EditText
+            android:id="@+id/etEventDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Event Date (YYYY-MM-DD)"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"/>
+
+        <EditText
+            android:id="@+id/etEventTime"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Event Time"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"/>
+
+        <EditText
+            android:id="@+id/etEventVenue"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Event Venue"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"/>
+
+        <EditText
+            android:id="@+id/etMaxParticipants"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Maximum Participants"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/etRegistrationFee"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Registration Fee"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B9A5DD"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnAddEvent"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="ADD EVENT"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7660A6"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
